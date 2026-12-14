@@ -1,0 +1,5 @@
+﻿2026-12-14T08:10:02Z INFO  api-gateway started on :8080
+2026-12-14T08:12:19Z WARN  upstream-auth latency=1420ms threshold=500ms
+2026-12-14T08:15:44Z ERROR payment-service returned 503 Service Unavailable (retry_attempt=3)
+2026-12-14T08:16:01Z ERROR payment-service timeout after 3000ms on /v1/charge
+2026-12-14T08:18:22Z INFO  healthcheck passed (200 OK)
